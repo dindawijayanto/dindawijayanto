@@ -1,6 +1,6 @@
 # Hi, I'm Dinda 👋
 
-**AI Researcher at the Intelligent System Laboratory, FILKOM Universitas Brawijaya** · Informatics Engineering student (GPA 3.94/4.00)
+**AI Researcher at the Intelligent System Laboratory, FILKOM Universitas Brawijaya** · Informatics Engineering student
 
 I enjoy research most: taking real-world data, experimenting with models, and turning the results into something that works. My focus is **computer vision for healthcare**: gait-based scoliosis screening and cataract detection that runs on low-end smartphones. I also ship AI into real products, such as a Gemini-powered virtual try-on that is live for a batik SME.
 
