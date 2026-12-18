@@ -72,7 +72,8 @@ I enjoy research most: taking messy real-world data, experimenting with models, 
 
 - 🧪 Passed a selective 3-month internship to join the **Intelligent System Laboratory** as an AI Researcher
 - 🥇 **1st Place** at 2 business plan competitions (EJBC 2025, INVFEST x ISF 9.0)
-- 🏦 **Top 10** BCA Business Case Competition 2025
+- 🏅 **Honorable Mention 1** at Hackathon JOINTS 2026 (FMIPA UGM) with DesaNyala
+- 🌟 **Best Final Project & Best Project Collaboration** at PM Academy ARKAVIDIA 9.0 (2025)
 - 👩‍🏫 Teaching Assistant for Algorithms & Data Structures and Database at FILKOM UB
 
 ---
